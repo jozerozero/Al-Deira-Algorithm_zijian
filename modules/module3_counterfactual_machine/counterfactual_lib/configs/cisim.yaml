@@ -1,0 +1,60 @@
+dataset: cisim
+seed: 1
+
+early_stop: 2000 # usually multiplication of inner_iters
+train_iters: 100
+inner_iters: # search from following list
+  - 100
+val_metric: mae
+test_metric: cf_mae,cf_rmse
+checkpoint_dir: checkpoints/cisim
+
+model:
+  parent:
+    init_type: gaussian
+    lr: 0.001
+    polyak: 0.998
+    decay: 0.5
+    loss_type:
+      - l1
+    patience: 500
+    cooldown: 0
+    min_lr: 0.0001
+    weight_decay: 0.0
+    batch_size: 1024
+    n_layers: 2
+    norm: bn
+    activ: elu
+    hidden_dim: 200
+    target_embed_dim: 100
+    log_iter: 1
+  child:
+    init_type: gaussian
+    lr:
+      - 0.005
+    polyak: 0.998
+    decay: 0.5
+    patience: 500
+    cooldown: 0
+    min_lr: 0.0001
+    weight_decay: 0.
+    batch_size: 128
+    tau_embed_dim: 10
+    n_layers: 2
+    norm: bn
+    activ: elu
+    hidden_dim: 200
+    log_iter: 10
+
+
+
+data:
+  train_data: datasets/cisim.train.npz
+  test_data: datasets/cisim.test.npz
+  val_rate: 0
+  covariate_dim: 1
+  target_dim: 1
+  treatment_dim: 1
+  discrete_treatment: no
+  cf_bound: 2.0
+  discrete_range: 2

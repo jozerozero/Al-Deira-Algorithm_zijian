@@ -1,0 +1,64 @@
+dataset: ihdp100
+seed: 1
+
+early_stop: 2000 # usually multiplication of inner_iters
+train_iters: 300
+inner_iters: # search from following list
+  - 50
+val_metric: pehe
+test_metric: pehe,ate
+checkpoint_dir: checkpoints/ihdp100
+
+model:
+  parent:
+    init_type: default
+    lr: 0.0001
+    polyak: 0.998
+    decay: 0.5
+    loss_type:
+      - mse
+    patience: 500
+    cooldown: 0
+    min_lr: 0.0001
+    weight_decay: 0.0
+    batch_size:
+      - 128
+      - 256
+      - 512
+    n_layers:
+      - 5
+    norm: none
+    activ: elu
+    hidden_dim: 100
+    target_embed_dim: 100
+    log_iter: 1
+  child:
+    init_type: default
+    lr:
+      - 0.0001
+    polyak: 0.998
+    decay: 0.5
+    patience: 500
+    cooldown: 0
+    min_lr: 0.0001
+    weight_decay: 0.0
+    batch_size: 512
+    tau_embed_dim: 10
+    n_layers: 5
+    norm: none
+    activ: elu
+    hidden_dim: 200
+    log_iter: 10
+
+
+
+data:
+  train_data: datasets/ihdp_npci_1-100.train.npz
+  test_data: datasets/ihdp_npci_1-100.test.npz
+  val_rate: 0.3
+  covariate_dim: 25
+  target_dim: 1
+  treatment_dim: 1
+  discrete_treatment: yes
+  cf_bound: 1.0
+  discrete_range: 2

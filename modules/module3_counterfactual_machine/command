@@ -1,0 +1,13 @@
+[RUN 1/4160] python -m modules.module3_counterfactual_machine.quantile_main --mode inverse --student_id 100004 --dataset kbza --iteration 5th_iteration --target_node Arabic_Language_2324_Term1 --target_value 41 --parent Arabic_Language_2324_Term2 --immutable Gender,Student_ID
+
+[RUN 2/4160] python -m modules.module3_counterfactual_machine.quantile_main --mode inverse --student_id 100004 --dataset kbza --iteration 5th_iteration --target_node Arabic_Language_2324_Term1 --target_value 42 --parent Arabic_Language_2324_Term3 --immutable Gender,Student_ID
+
+[RUN 3/4160] python -m modules.module3_counterfactual_machine.quantile_main --mode inverse --student_id 100004 --dataset kbza --iteration 5th_iteration --target_node Arabic_Language_2324_Term1 --target_value 48 --parent Arabic_Language_2425_Term1 --immutable Gender,Student_ID
+
+[RUN 4/4160] python -m modules.module3_counterfactual_machine.quantile_main --mode inverse --student_id 100004 --dataset kbza --iteration 5th_iteration --target_node Arabic_Language_2324_Term1 --target_value 41 --parent Arts_2324_Term1 --immutable Gender,Student_ID
+
+[RUN 5/4160] python -m modules.module3_counterfactual_machine.quantile_main --mode inverse --student_id 100004 --dataset kbza --iteration 5th_iteration --target_node Arabic_Language_2324_Term1 --target_value 57 --parent Arts_2324_Term2 --immutable Gender,Student_ID
+
+[RUN 6/4160] python -m modules.module3_counterfactual_machine.quantile_main --mode inverse --student_id 100004 --dataset kbza --iteration 5th_iteration --target_node Arabic_Language_2324_Term1 --target_value 50 --parent Arts_2324_Term3 --immutable Gender,Student_ID
+
+[RUN 7/4160] python -m modules.module3_counterfactual_machine.quantile_main --mode inverse --student_id 100004 --dataset kbza --iteration 5th_iteration --target_node Arabic_Language_2324_Term1 --target_value 41 --parent Drama_2324_Term1 --immutable Gender,Student_ID

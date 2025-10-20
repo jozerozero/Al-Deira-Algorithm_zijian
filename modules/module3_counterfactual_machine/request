@@ -1,0 +1,25 @@
+curl -X POST "http://localhost:8001/run" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "mode": "forward",
+    "student_id": "100004",
+    "dataset": "kbza",
+    "iteration": "8th_iteration",
+    "categories": ["Academics"],
+    "targets": "Academics:Physical_Education_2324_Term3=51.76"
+  }'
+
+
+
+curl -X POST "http://localhost:8001/run" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "mode": "inverse",
+    "student_id": "100004",
+    "dataset": "kbza",
+    "iteration": "8th_iteration",
+    "categories": ["Academics"],
+    "targets": "Academics:Physical_Education_2324_Term3=60",
+    "parent": "Some_Parent_Node",
+    "immutable": "Gender,Student_ID"
+  }'

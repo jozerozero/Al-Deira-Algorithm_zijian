@@ -1,0 +1,64 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+.env/
+venv/
+ENV/
+.venv/
+pip-wheel-metadata/
+dist/
+build/
+*.egg-info/
+
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+debug/**
+
+checkpoints/**
+
+dataset/**
+# !dataset/
+# !dataset/template/
+# !dataset/template/**
+# !dataset/template/.gitkeep
+
+modules/**/history/**
+modules/**/result/**
+modules/**/logs/**
+# !modules/
+# !modules/module1_causal_graph/result/
+# !modules/module1_causal_graph/result/**
+
+# result/**
+# !result/
+# !result/kbza/
+# !result/kbza/**
+# !result/kbza/.gitkeep
+result/kbza/future_path_simulator/**
+result/**/history/**
+tmp_env/
+!.gitkeep
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+modules/module3_counterfactual_machine/counterfactual_lib/checkpoints/** */
+result

@@ -1,0 +1,60 @@
+dataset: toy1
+seed:
+  - 1
+
+early_stop: 2000 # usually multiplication of inner_iters
+train_iters: 3
+inner_iters: # search from following list
+  - 3
+val_metric: time
+test_metric: cf_mae,cf_rmse
+checkpoint_dir: checkpoints/
+
+model:
+  parent:
+    init_type: half
+    lr: 0.001 #0.005
+    polyak: 0.998
+    decay: 0.5
+    loss_type:
+      - l1
+    patience: 500
+    cooldown: 0
+    min_lr: 0.00001
+    weight_decay: 0.0
+    batch_size: 20
+    n_layers: 1
+    norm: none
+    activ: none
+    hidden_dim: 1
+    target_embed_dim: 1
+    log_iter: 1
+  child:
+    init_type: default
+    lr: 0.0000001
+    polyak: 0.998
+    decay: 0.5
+    patience: 500
+    cooldown: 0
+    min_lr: 0.000001
+    weight_decay: 0.0
+    batch_size: 20
+    tau_embed_dim: 1
+    n_layers: 1
+    norm: none
+    activ: none
+    hidden_dim: 1
+    log_iter: 10
+
+
+
+data:
+  train_data: none
+  test_data: none
+  val_rate: 0
+  covariate_dim: 1
+  target_dim: 1
+  treatment_dim: 1
+  discrete_treatment: no
+  cf_bound: 1.0
+  discrete_range: 2

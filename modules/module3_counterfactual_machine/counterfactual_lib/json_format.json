@@ -1,0 +1,90 @@
+{
+    "student_id": "100002",
+    "dataset": "kbza",
+    "iteration": "4th_iteration",
+    "name": "100002",
+    "surname": "100002",
+    "dob": "01/01/2025",
+    "cycle": "Cycle1",
+    "grade": "Grade5",
+    "key_insights": {
+        "radar_chart": {
+            "brain": 67.0,
+            "run": 85.0,
+            "heart": 90.0
+        },
+        "description": "The user's talent refers to their unique skills and strengths that can be leveraged to achieve specific goals or solve problems effectively."
+    },
+    "results": {
+        "Academics": {
+            "available_subjects": [
+                "RWI",
+                "Science",
+                "Arts",
+                "Drama",
+                "English Language",
+                "Islamic Education",
+                "Mathematics",
+                "Music",
+                "Physical Education (PE)",
+                "STEAM/CCDI",
+                "UAE Social Studies",
+                "Arabic Language"
+            ],
+            "target_variable": {
+                "RWI": {
+                    "current grade": {
+                        "current_grade": 53.0,
+                        "full_grade": 100.0
+                    },
+                    "target grade": {
+                        "target_grade": 70.0,
+                        "full_grade": 100.0
+                    },
+                    "actions_to_be_taken": {
+                        "Islamic education": "Your percentile in Arabic Language suggests that focusing more attention there could be beneficial."
+                    },
+                    "simulated_success_threats": {
+                        "potential threats": "The student is performing well in this subject, with all related factors above the threshold.",
+                        "success scenario": "The student is performing well in this subject, with all related factors above the threshold."
+                    },
+                    "errors": {}
+                }
+            }
+        },
+        "S, E & Wellbeing": {
+            "available_subjects": [
+                "Attendence"
+            ],
+            "target_variable": {
+                "Attendence": {
+                    "current grade": {
+                        "current_grade": 80.0,
+                        "full_grade": 100.0
+                    },
+                    "target grade": {
+                        "target_grade": 90.0,
+                        "full_grade": 100.0
+                    },
+                    "actions_to_be_taken": {
+                        "Parent1": "Your percentile in Arabic Language indicates a chance to focus more attention there.",
+                        "Parent2": "Since Attendence is currently at 32.5 percentile, focusing on it could lead to better results."
+                    },
+                    "simulated_success_threats": {
+                        "potential threats": "The student is performing well in this subject, with all related factors above the threshold.",
+                        "success scenior": "The student is performing well in this subject, with all related factors above the threshold."
+                    },
+                    "errors": {}
+                }
+            }
+        },
+        "Health": {
+            "available_subjects": [ 
+                "BWI",
+                "WHO_Zscore",
+                "Weight"
+            ],
+            "target_variable": {}
+        }
+    }
+}
